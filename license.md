@@ -253,6 +253,6 @@ whole thing is rebuilt each patch anyway, that difference is small.
 
 ---
 
-*dead-by-daylight-utility-pack · Updated 2026-12-31 · Shared under the MIT License*
+*dead-by-daylight-utility-pack · Updated 2027-01-01 · Shared under the MIT License*
 
-<!-- rev 2026-12-31 -->
+<!-- rev 2027-01-01 -->
